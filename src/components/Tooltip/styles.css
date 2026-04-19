@@ -1,0 +1,63 @@
+.tooltip-wrapper {
+    position: relative;
+    display: inline-block;
+    height: fit-content;
+    image-rendering: pixelated;
+    
+}
+
+.tooltip-text {
+    text-shadow: 2px 2px 0px #252131;
+    padding: 0px 6px 2px 4px;
+    background-color: #110010;
+    border: 2px solid #220150;
+    font-family: Minecraftia !important;
+    font-size: 15px;
+        position: fixed;
+    z-index: 9999;
+    pointer-events: none;
+    white-space: nowrap;
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    gap: 1px;
+    /* border: #110010 2px solid; */
+    box-shadow:
+        2px 0 0 0 #110010,
+        -2px 0 0 0 #110010,
+        0 2px 0 0 #110010,
+        0 -2px 0 0 #110010;
+    border-radius: 2px;
+    /* image-rendering: pixelated; */
+    opacity: 0.95;
+}
+
+.tooltip-title {
+    display: block;
+    color: var(--text-title);
+    margin-bottom: -2px;
+}
+
+.tooltip-content {
+    display: block;
+    color: var(--text-secondary);
+    margin: 0px;
+    margin-bottom: -2px;
+}
+
+.tooltip-footer {
+    display: block;
+    color: var(--text-footer);
+    margin: 0px;
+    margin-bottom: -2px;
+}
+
+.tooltip-info {
+    display: block;
+    color: var(--text-hint);
+    font-style: italic;
+    margin: 0px;
+    margin-bottom: -2px;
+}

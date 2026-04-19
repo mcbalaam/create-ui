@@ -1,0 +1,4 @@
+/* wrapper that intercepts wheel events — layout-transparent */
+.scroll-anchor {
+    display: contents;
+}
